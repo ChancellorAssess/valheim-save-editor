@@ -1,0 +1,15 @@
+valheim
+valheim-windows
+valheim-offline
+valheim-tool
+valheim-save-windows
+valheim-save-offline
+valheim-save-tool
+save-editor
+savegame
+valheim-save-editor
+valheim-config-editor
+valheim-profile-manager
+valheim-save-editor-windows
+valheim-skill-levels
+valheim-inventory-gear
